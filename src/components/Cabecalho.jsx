@@ -1,16 +1,50 @@
 function Cabecalho() {
   return (
-    <header className="container-fluid bg-dark text-white text-center py-5">
-
+    <nav className="navbar navbar-expand-lg navbar-dark bg-dark shadow">
       <div className="container">
-        <h1 className="display-4 fw-bold">Meu Perfil</h1>
 
-        <p className="lead mb-0">
-          Conheça um pouco sobre mim!
-        </p>
+        <a className="navbar-brand fw-bold" href="#">
+          Rayca | Meu Perfil
+        </a>
+
+        <button
+          className="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <span className="navbar-toggler-icon"></span>
+        </button>
+
+        <div className="collapse navbar-collapse" id="menuPrincipal">
+          <ul className="navbar-nav ms-auto">
+
+            <li className="nav-item">
+              <a className="nav-link active" href="#">
+                Início
+              </a>
+            </li>
+
+            <li className="nav-item">
+              <a className="nav-link" href="#perfil">
+                Perfil
+              </a>
+            </li>
+
+            <li className="nav-item">
+              <a className="nav-link" href="#rodape">
+                Contato
+              </a>
+            </li>
+
+          </ul>
+        </div>
+
       </div>
-
-    </header>
+    </nav>
   );
 }
 
