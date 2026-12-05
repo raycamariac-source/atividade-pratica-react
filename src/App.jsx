@@ -1,5 +1,5 @@
-import 'bootstrap/dist/css/bootstrap.min.css';
-import 'bootstrap/dist/js/bootstrap.bundle.min.js';
+import './framework/bootstrap.min.css';
+import './framework/bootstrap.bundle.min.js';
 
 import Cabecalho from './components/Cabecalho';
 import CartaoPerfil from './components/CartaoPerfil';
